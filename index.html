@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alan Rasubala's | Portfolio</title>
+  <link rel="stylesheet" href="idk.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Alan Rasubala
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">   
+    <img src="e/blegh.jpg" alt="dumahh" class="pfp" />   
+    <h1>Hi, I'm Alan Rasubala
+    <p>A future AI engineer and game developer that has a goal to make a new generation of technology.</p>   
+    <a href="#projects" class="btn">View My Academic Certificates</a>
+  </section>
+
+  <section id="about" class="container">
+    <h2>About & Skills</h2>
+    <p>I specialize in turning ideas into clean, functional websites and applications. Replace this paragraph with a short summary of your background, experience, and what kind of work you enjoy doing.</p>
+    <div class="skills-list">
+      <span class="skill-tag">Lua</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Game making</span>
+      <span class="skill-tag">Responsive Layouts</span>
+      <span class="skill-tag">Git</span>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Gallery of Certificates (Academic & Extracurriculers)</h2>
+
+    <div class="projects-grid">
+      <article class="project-card" data-category="web">
+        <img src="e/cert.jpg" alt="Philippine Consulate Art Month">
+        <div class="project-info">
+          <h3>Philipine Consulate Art Month</h3>
+          <p>This is a certificate of arts given from the Philipines Consulate event. </p>
+          <div class="project-links">
+          </div>
+      </article>
+
+      <article class="project-card" data-category="design">
+        <img src="e/cert1.jpg" alt="English E-certificate">
+        <div class="project-info">
+          <h3>English E-certificate (Academic)</h3>
+          <p>This is a certificate of English proficiency and proves my skills in the language.</p>
+          <div class="project-links">
+          </div>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <img src="" alt="Typing Contest">
+        <div class="project-info">
+          <h3>Typing Contest</h3>
+          <p>A certificate of my typing contest participation and achievement.</p>
+          <div class="project-links">
+          </div>
+      </article>
+    </div>
+
+          <article class="project-card" data-category="web">
+        <img src="cert2.png" alt="idk">
+        <div class="project-info">
+          <h3>Art Booth Certificate</h3>
+          <p>A certificate of my participation and achievement in the art booth event.</p>
+          <div class="project-links">
+          </div>
+      </article>
+    </div>
+
+    </div>
+  </section>
+
+  <section id="projects" class="gallery-section">
+    <h2>Gallery of School events</h2>
+    <div class="gallery-images">
+    <img src="e/random.jpg" alt="Students at school event booth">
+    <h2 class="text">Art Charity Concert Booth 2026</h2>
+    <img src="e/random1.jpg" alt="Group photo at school event">
+    <h2 class="text">Concert Charity 2026</h2>
+    <img src="e/random2.png" alt="Group photo at school event">
+    <h2 class="text">Beach cleaning at Malalayang Beach 2026</h2>
+    <img src="e/random3.jpg" alt="Group photo at school event">
+    <h2 class="text">Kite Flying Event 2026</h2>
+    <img src="e/random4.jpg" alt="Group photo at school event">
+    <h2 class="text">Camping 2026</h2>
+    <img src="e/random5.jpg" alt="Group photo at school event">
+    <h2 class="text">Orientation 2026</h2>
+  </div>
+</section>
+
+<section id="contact" class="Contacts">
+  <div class="contact-container">
+    <h2>Contact Me!</h2>
+    <p>Have a question or want to work together? Send me a message below.</p>
+
+    <form action="#" method="POST" class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+  <script>
+    function filterProjects(category, btn) {
+      // Update active button
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Show/hide cards
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+  <script>
+    let titleText = "Alan Rasubala's | Portfolio of the Stars!      ";
+
+    setInterval(function () {
+      // Moves the first letter to the very end of the text
+      titleText = titleText.substring(1) + titleText.charAt(0);
+      document.title = titleText;
+    }, 150); // speed of the title change in milliseconds
+  </script>
+
+</body>
+</html>
