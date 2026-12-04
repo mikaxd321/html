@@ -21,7 +21,7 @@
       content: "";
       position: fixed;
       inset: 0;
-      background-image: url('e/mika.jpeg');
+      background-image: url('e/mika.jpg');
       background-size: cover;
       background-position: center;
       filter: contrast(60%) opacity(0.4);
