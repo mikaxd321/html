@@ -168,6 +168,19 @@
       transition: transform 0.2s, box-shadow 0.2s;
     }
 
+    .project-card1 {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      width: 300px;       /* Narrower width */
+      min-height: 450px; 
+      margin-bottom: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
     .project-card:hover {
       transform: translateY(-10px);
       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
