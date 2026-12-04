@@ -378,3 +378,11 @@
   margin-left: auto;
   margin-right: auto;       /* Centers the image horizontally */
 }
+
+.card-img {
+  width: 100%;          /* Makes the image fit the width of the card */
+  height: auto;         /* Keeps the original proportions without stretching */
+  border-radius: 8px;   /* Optional: rounds the corners slightly */
+  margin-bottom: 12px;  /* Adds space between the image and the title */
+  display: block;
+}
