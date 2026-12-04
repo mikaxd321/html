@@ -161,13 +161,13 @@
     .project-card {
       background: #fff;
       border: 1px solid #e2e8f0;
+      margin-bottom: 20px;
       border-radius: 10px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       transition: transform 0.2s, box-shadow 0.2s;
     }
-
     .project-card1 {
       background: #fff;
       border: 1px solid #e2e8f0;
